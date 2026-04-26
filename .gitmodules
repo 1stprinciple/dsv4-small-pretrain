@@ -1,0 +1,15 @@
+[submodule "Megatron-LM"]
+	path = Megatron-LM
+	url = https://github.com/swiss-ai/Megatron-LM.git
+[submodule "apertus-pretrain-code"]
+	path = apertus-pretrain-code
+	url = https://github.com/swiss-ai/pretrain-code.git
+[submodule "apertus-pretrain-data"]
+	path = apertus-pretrain-data
+	url = https://github.com/swiss-ai/pretrain-data.git
+[submodule "apertus-tech-report"]
+	path = apertus-tech-report
+	url = https://github.com/swiss-ai/apertus-tech-report.git
+[submodule "Moonlight"]
+	path = Moonlight
+	url = https://github.com/MoonshotAI/Moonlight.git

@@ -7,11 +7,13 @@ See [`PLAN.md`](./PLAN.md) for the full recipe, sizing, data curriculum, and mil
 ## Quick start
 
 ```bash
-./scripts/setup.sh        # clones vendored repos (Megatron-LM, Moonlight, Apertus)
+git clone --recurse-submodules https://github.com/1stprinciple/dsv4-small-pretrain.git
+# or, if you already cloned without --recurse-submodules:
+./scripts/setup.sh
 # then edit scripts/submit_dsv4_small.sh DATAROOT/MEGATRON_LM_DIR and sbatch it
 ```
 
-## Vendored repos (cloned by setup, not committed)
+## Vendored repos (git submodules)
 
 - [`swiss-ai/Megatron-LM`](https://github.com/swiss-ai/Megatron-LM) — training framework (DeepSeek-V3 MLA + MoE supported; Muon to be ported in)
 - [`swiss-ai/pretrain-code`](https://github.com/swiss-ai/pretrain-code) — reference Apertus 8B/70B launch scripts
